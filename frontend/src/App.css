@@ -1,0 +1,243 @@
+/* ==================== 1. COREUI (IMPORTED IN index.js) ==================== */
+/* DO NOT IMPORT COREUI HERE — IT'S IN index.js */
+
+/* ==================== 2. YOUR CUSTOM STYLES — WILL WIN ==================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  color: #2c3e50;
+}
+
+/* HEADER */
+.c-header {
+  background: linear-gradient(90deg, #1e3c72, #2a5298) !important;
+  color: white !important;
+  padding: 1.5rem 0 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  margin-bottom: 2rem !important;
+}
+
+.c-header h1,
+.c-header h3 {
+  margin: 0 !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px !important;
+}
+
+/* CARDS */
+.card {
+  border: none !important;
+  border-radius: 16px !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08) !important;
+  transition: all 0.3s ease !important;
+}
+
+.card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12) !important;
+}
+
+.card-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  padding: 1.2rem 1.5rem !important;
+  font-weight: 600 !important;
+  border: none !important;
+}
+
+.card-header.bg-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%) !important;
+}
+
+/* BUTTONS */
+.btn {
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  padding: 0.75rem 1.5rem !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1) !important;
+}
+
+.btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e, #38ef7d) !important;
+  border: none !important;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea, #764ba2) !important;
+  border: none !important;
+}
+
+.btn-info {
+  background: linear-gradient(135deg, #56ccf2, #2f80ed) !important;
+  border: none !important;
+}
+
+/* TABLES */
+.table {
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08) !important;
+}
+
+.table th {
+  background: #f8f9fa !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  font-size: 0.85rem !important;
+  letter-spacing: 1px !important;
+  color: #495057 !important;
+  border: none !important;
+  padding: 1rem !important;
+}
+
+.table td {
+  vertical-align: middle !important;
+  padding: 1rem !important;
+  border-color: #e9ecef !important;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: rgba(0, 0, 0, 0.02) !important;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(102, 126, 234, 0.08) !important;
+}
+
+/* BADGES */
+.badge {
+  padding: 0.5em 1em !important;
+  border-radius: 50px !important;
+  font-weight: 600 !important;
+  font-size: 0.8rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+}
+
+.badge-success {
+  background: linear-gradient(135deg, #11998e, #38ef7d) !important;
+  color: white !important;
+}
+
+.badge-warning {
+  background: linear-gradient(135deg, #f093fb, #f5576c) !important;
+  color: white !important;
+}
+
+/* FORMS */
+.form-control,
+.form-select {
+  border-radius: 12px !important;
+  border: 2px solid #e0e6ed !important;
+  padding: 0.75rem 1rem !important;
+  transition: all 0.3s ease !important;
+  font-size: 1rem !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #667eea !important;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25) !important;
+}
+
+/* ALERTS */
+.alert {
+  border: none !important;
+  border-radius: 12px !important;
+  padding: 1rem 1.5rem !important;
+  margin-bottom: 1.5rem !important;
+  font-weight: 500 !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important;
+}
+
+.alert-success {
+  background: linear-gradient(135deg, #d4fc79, #96e6a1) !important;
+  color: #155724 !important;
+}
+
+.alert-danger {
+  background: linear-gradient(135deg, #ff9a9e, #fecfef) !important;
+  color: #721c24 !important;
+}
+
+.alert-info {
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb) !important;
+  color: #0c5460 !important;
+}
+
+/* TABS */
+.nav-tabs .nav-link {
+  border: none !important;
+  border-radius: 12px 12px 0 0 !important;
+  padding: 0.75rem 1.5rem !important;
+  font-weight: 600 !important;
+  color: #6c757d !important;
+  margin-right: 0.5rem !important;
+}
+
+.nav-tabs .nav-link.active {
+  background: linear-gradient(135deg, #667eea, #764ba2) !important;
+  color: white !important;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3) !important;
+}
+
+/* LOGIN & HOME */
+.login-container,
+.min-vh-100 {
+  min-height: 100vh !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+.login-container .card,
+.min-vh-100 .card {
+  border-radius: 20px !important;
+  overflow: hidden !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2) !important;
+}
+
+.login-container .card-header,
+.min-vh-100 .card-header {
+  background: linear-gradient(135deg, #1e3c72, #2a5298) !important;
+  color: white !important;
+  padding: 2rem !important;
+  text-align: center !important;
+}
+
+.login-container .card-header h3,
+.min-vh-100 .card-header h3 {
+  margin: 0 !important;
+  font-size: 1.8rem !important;
+  font-weight: 700 !important;
+}
+
+.login-container .card-body,
+.min-vh-100 .card-body {
+  padding: 2.5rem !important;
+}
+
+.text-center h1 {
+  font-size: 2.5rem !important;
+  font-weight: 800 !important;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

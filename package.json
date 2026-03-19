@@ -1,0 +1,14 @@
+{
+  "name": "citybus-tracker",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && nodemon server.js",
+    "client": "cd frontend && cross-env PORT=3001 npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2",
+    "cross-env": "^7.0.3"
+  }
+}
